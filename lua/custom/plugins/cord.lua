@@ -17,7 +17,7 @@ return {
     text = {
       workspace = '',
       editing = function(opts)
-        return 'Editing CheckmateChris1 stuff'
+        return string.format('Editing %s - %s:%s', opts.filename, opts.cursor_line, opts.cursor_char)
       end,
     },
   },
